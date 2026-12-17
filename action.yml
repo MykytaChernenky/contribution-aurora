@@ -1,0 +1,25 @@
+name: Contribution Aurora
+description: Draws your GitHub contributions as northern lights
+author: Mykyta Chernenky
+branding:
+  icon: moon
+  color: green
+inputs:
+  user:
+    description: Whose contributions to draw
+    default: ${{ github.repository_owner }}
+  output:
+    description: Where to write the SVG
+    default: dist/aurora.svg
+  token:
+    description: Used only to read the contribution calendar
+    default: ${{ github.token }}
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: node "$GITHUB_ACTION_PATH/index.js"
+      env:
+        GITHUB_TOKEN: ${{ inputs.token }}
+        AURORA_USER: ${{ inputs.user }}
+        AURORA_OUTPUT: ${{ inputs.output }}

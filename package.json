@@ -1,0 +1,9 @@
+{
+  "name": "contribution-aurora",
+  "version": "1.0.0",
+  "description": "Your GitHub contributions as northern lights.",
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "private": true
+}
