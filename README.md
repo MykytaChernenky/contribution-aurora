@@ -1,12 +1,12 @@
 # contribution-aurora
 
-[![test](https://github.com/NikitaChernenky/contribution-aurora/actions/workflows/test.yml/badge.svg)](https://github.com/NikitaChernenky/contribution-aurora/actions/workflows/test.yml)
+[![test](https://github.com/MykytaChernenky/contribution-aurora/actions/workflows/test.yml/badge.svg)](https://github.com/MykytaChernenky/contribution-aurora/actions/workflows/test.yml)
 
 Your year on GitHub, drawn as northern lights. Each day is one ray. The more you did that day, the taller and brighter it burns.
 
 ![Northern lights over a snowy horizon, with a taller, brighter ray for each busy day](example.svg)
 
-<sub>Made-up data. [See a real one](https://github.com/NikitaChernenky), redrawn every day.</sub>
+<sub>Made-up data. [See a real one](https://github.com/MykytaChernenky), redrawn every day.</sub>
 
 ## Put it on your profile
 
@@ -26,7 +26,7 @@ Your year on GitHub, drawn as northern lights. Each day is one ray. The more you
      draw:
        runs-on: ubuntu-latest
        steps:
-         - uses: NikitaChernenky/contribution-aurora@v1
+         - uses: MykytaChernenky/contribution-aurora@v1
            with:
              output: dist/aurora.svg
          - name: Publish to the output branch
